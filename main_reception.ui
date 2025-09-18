@@ -1,0 +1,1520 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<ui version="4.0">
+ <class>Main_reception</class>
+ <widget class="QMainWindow" name="Main_reception">
+  <property name="geometry">
+   <rect>
+    <x>0</x>
+    <y>0</y>
+    <width>800</width>
+    <height>600</height>
+   </rect>
+  </property>
+  <property name="minimumSize">
+   <size>
+    <width>800</width>
+    <height>600</height>
+   </size>
+  </property>
+  <property name="windowTitle">
+   <string>MainWindow</string>
+  </property>
+  <property name="styleSheet">
+   <string notr="true">QWidget {
+	background-color: #dadada;
+	color: white;
+}</string>
+  </property>
+  <widget class="QWidget" name="widget_central">
+   <layout class="QGridLayout" name="gridLayout_2">
+    <property name="leftMargin">
+     <number>9</number>
+    </property>
+    <item row="0" column="1">
+     <widget class="QWidget" name="contenedor" native="true">
+      <property name="styleSheet">
+       <string notr="true"/>
+      </property>
+      <layout class="QGridLayout" name="gridLayout">
+       <property name="leftMargin">
+        <number>0</number>
+       </property>
+       <property name="topMargin">
+        <number>0</number>
+       </property>
+       <property name="rightMargin">
+        <number>0</number>
+       </property>
+       <property name="bottomMargin">
+        <number>0</number>
+       </property>
+       <item row="0" column="1">
+        <widget class="QWidget" name="pb_contenedor" native="true">
+         <property name="styleSheet">
+          <string notr="true">QWidget {
+	background-color: #1f1f1f;
+	border-radius: 15px;
+}
+
+QLabel {
+	margin: 5px;
+}
+
+QPushButton {
+	background-color: transparent;
+	border-radius: 5px;
+	font-size: 16px;
+	font-weight: bold;
+	margin: 0px 10px 0px 10px;
+	padding: 10px;
+}
+
+QPushButton::hover {
+	background-color: #2a2a2a;
+}
+
+QPushButton:checked {
+	background-color: #2a2a2a;
+}</string>
+         </property>
+         <layout class="QVBoxLayout" name="verticalLayout_2">
+          <property name="spacing">
+           <number>6</number>
+          </property>
+          <property name="leftMargin">
+           <number>0</number>
+          </property>
+          <property name="topMargin">
+           <number>9</number>
+          </property>
+          <property name="rightMargin">
+           <number>0</number>
+          </property>
+          <property name="bottomMargin">
+           <number>0</number>
+          </property>
+          <item>
+           <widget class="QPushButton" name="pb_desplegable">
+            <property name="styleSheet">
+             <string notr="true"/>
+            </property>
+            <property name="text">
+             <string/>
+            </property>
+            <property name="icon">
+             <iconset resource="app/static/icons.qrc">
+              <normaloff>:/icons/menu.png</normaloff>:/icons/menu.png</iconset>
+            </property>
+            <property name="iconSize">
+             <size>
+              <width>24</width>
+              <height>24</height>
+             </size>
+            </property>
+            <property name="checkable">
+             <bool>true</bool>
+            </property>
+            <property name="checked">
+             <bool>false</bool>
+            </property>
+            <property name="autoExclusive">
+             <bool>false</bool>
+            </property>
+           </widget>
+          </item>
+          <item>
+           <widget class="QLabel" name="logo">
+            <property name="maximumSize">
+             <size>
+              <width>219</width>
+              <height>135</height>
+             </size>
+            </property>
+            <property name="text">
+             <string/>
+            </property>
+            <property name="pixmap">
+             <pixmap resource="app/static/icons.qrc">:/icons/hotel-final-4.png</pixmap>
+            </property>
+            <property name="scaledContents">
+             <bool>false</bool>
+            </property>
+            <property name="alignment">
+             <set>Qt::AlignmentFlag::AlignCenter</set>
+            </property>
+           </widget>
+          </item>
+          <item>
+           <spacer name="verticalSpacer_4">
+            <property name="orientation">
+             <enum>Qt::Orientation::Vertical</enum>
+            </property>
+            <property name="sizeHint" stdset="0">
+             <size>
+              <width>20</width>
+              <height>40</height>
+             </size>
+            </property>
+           </spacer>
+          </item>
+          <item alignment="Qt::AlignmentFlag::AlignLeft">
+           <widget class="QPushButton" name="pb_dashboard">
+            <property name="enabled">
+             <bool>true</bool>
+            </property>
+            <property name="text">
+             <string> Dashboard</string>
+            </property>
+            <property name="icon">
+             <iconset resource="app/static/icons.qrc">
+              <normaloff>:/icons/inicio.png</normaloff>:/icons/inicio.png</iconset>
+            </property>
+            <property name="iconSize">
+             <size>
+              <width>24</width>
+              <height>24</height>
+             </size>
+            </property>
+            <property name="checkable">
+             <bool>true</bool>
+            </property>
+            <property name="checked">
+             <bool>true</bool>
+            </property>
+            <property name="autoExclusive">
+             <bool>true</bool>
+            </property>
+           </widget>
+          </item>
+          <item>
+           <spacer name="verticalSpacer_3">
+            <property name="orientation">
+             <enum>Qt::Orientation::Vertical</enum>
+            </property>
+            <property name="sizeHint" stdset="0">
+             <size>
+              <width>20</width>
+              <height>40</height>
+             </size>
+            </property>
+           </spacer>
+          </item>
+          <item alignment="Qt::AlignmentFlag::AlignLeft">
+           <widget class="QPushButton" name="pb_check_in">
+            <property name="layoutDirection">
+             <enum>Qt::LayoutDirection::LeftToRight</enum>
+            </property>
+            <property name="autoFillBackground">
+             <bool>false</bool>
+            </property>
+            <property name="text">
+             <string> Check-in</string>
+            </property>
+            <property name="icon">
+             <iconset resource="app/static/icons.qrc">
+              <normaloff>:/icons/llave-habitacion.png</normaloff>:/icons/llave-habitacion.png</iconset>
+            </property>
+            <property name="iconSize">
+             <size>
+              <width>24</width>
+              <height>24</height>
+             </size>
+            </property>
+            <property name="checkable">
+             <bool>true</bool>
+            </property>
+            <property name="checked">
+             <bool>false</bool>
+            </property>
+            <property name="autoExclusive">
+             <bool>true</bool>
+            </property>
+            <property name="autoDefault">
+             <bool>false</bool>
+            </property>
+            <property name="default">
+             <bool>false</bool>
+            </property>
+            <property name="flat">
+             <bool>false</bool>
+            </property>
+           </widget>
+          </item>
+          <item>
+           <spacer name="verticalSpacer_8">
+            <property name="orientation">
+             <enum>Qt::Orientation::Vertical</enum>
+            </property>
+            <property name="sizeHint" stdset="0">
+             <size>
+              <width>20</width>
+              <height>40</height>
+             </size>
+            </property>
+           </spacer>
+          </item>
+          <item alignment="Qt::AlignmentFlag::AlignLeft">
+           <widget class="QPushButton" name="pb_check_out">
+            <property name="layoutDirection">
+             <enum>Qt::LayoutDirection::LeftToRight</enum>
+            </property>
+            <property name="autoFillBackground">
+             <bool>false</bool>
+            </property>
+            <property name="text">
+             <string> Check-out</string>
+            </property>
+            <property name="icon">
+             <iconset resource="app/static/icons.qrc">
+              <normaloff>:/icons/reserva.png</normaloff>:/icons/reserva.png</iconset>
+            </property>
+            <property name="iconSize">
+             <size>
+              <width>24</width>
+              <height>24</height>
+             </size>
+            </property>
+            <property name="checkable">
+             <bool>true</bool>
+            </property>
+            <property name="checked">
+             <bool>false</bool>
+            </property>
+            <property name="autoExclusive">
+             <bool>true</bool>
+            </property>
+            <property name="autoDefault">
+             <bool>false</bool>
+            </property>
+            <property name="default">
+             <bool>false</bool>
+            </property>
+            <property name="flat">
+             <bool>false</bool>
+            </property>
+           </widget>
+          </item>
+          <item>
+           <spacer name="verticalSpacer_2">
+            <property name="orientation">
+             <enum>Qt::Orientation::Vertical</enum>
+            </property>
+            <property name="sizeHint" stdset="0">
+             <size>
+              <width>20</width>
+              <height>40</height>
+             </size>
+            </property>
+           </spacer>
+          </item>
+          <item alignment="Qt::AlignmentFlag::AlignLeft">
+           <widget class="QPushButton" name="btn_hospedar">
+            <property name="maximumSize">
+             <size>
+              <width>1</width>
+              <height>1</height>
+             </size>
+            </property>
+            <property name="text">
+             <string> Hospedar</string>
+            </property>
+            <property name="icon">
+             <iconset>
+              <normaloff>app/static/hospedaje.png</normaloff>app/static/hospedaje.png</iconset>
+            </property>
+            <property name="iconSize">
+             <size>
+              <width>24</width>
+              <height>24</height>
+             </size>
+            </property>
+            <property name="checkable">
+             <bool>true</bool>
+            </property>
+            <property name="autoExclusive">
+             <bool>true</bool>
+            </property>
+           </widget>
+          </item>
+          <item alignment="Qt::AlignmentFlag::AlignLeft">
+           <widget class="QPushButton" name="btn_habitaciones">
+            <property name="text">
+             <string> Habitaciones</string>
+            </property>
+            <property name="icon">
+             <iconset resource="app/static/icons.qrc">
+              <normaloff>:/icons/habitacion.png</normaloff>:/icons/habitacion.png</iconset>
+            </property>
+            <property name="iconSize">
+             <size>
+              <width>24</width>
+              <height>24</height>
+             </size>
+            </property>
+            <property name="checkable">
+             <bool>true</bool>
+            </property>
+            <property name="autoExclusive">
+             <bool>true</bool>
+            </property>
+           </widget>
+          </item>
+          <item>
+           <spacer name="verticalSpacer_6">
+            <property name="orientation">
+             <enum>Qt::Orientation::Vertical</enum>
+            </property>
+            <property name="sizeHint" stdset="0">
+             <size>
+              <width>20</width>
+              <height>40</height>
+             </size>
+            </property>
+           </spacer>
+          </item>
+          <item alignment="Qt::AlignmentFlag::AlignLeft">
+           <widget class="QPushButton" name="btn_huespedes">
+            <property name="text">
+             <string> Huéspedes</string>
+            </property>
+            <property name="icon">
+             <iconset resource="app/static/icons.qrc">
+              <normaloff>:/icons/huesped.png</normaloff>:/icons/huesped.png</iconset>
+            </property>
+            <property name="iconSize">
+             <size>
+              <width>24</width>
+              <height>24</height>
+             </size>
+            </property>
+            <property name="checkable">
+             <bool>true</bool>
+            </property>
+            <property name="checked">
+             <bool>false</bool>
+            </property>
+            <property name="autoExclusive">
+             <bool>true</bool>
+            </property>
+           </widget>
+          </item>
+          <item>
+           <spacer name="verticalSpacer_7">
+            <property name="orientation">
+             <enum>Qt::Orientation::Vertical</enum>
+            </property>
+            <property name="sizeHint" stdset="0">
+             <size>
+              <width>20</width>
+              <height>40</height>
+             </size>
+            </property>
+           </spacer>
+          </item>
+          <item alignment="Qt::AlignmentFlag::AlignLeft">
+           <widget class="QPushButton" name="btn_cerrarSesion">
+            <property name="text">
+             <string> Cerrar Sesión</string>
+            </property>
+            <property name="icon">
+             <iconset resource="app/static/icons.qrc">
+              <normaloff>:/icons/sesion.png</normaloff>:/icons/sesion.png</iconset>
+            </property>
+            <property name="iconSize">
+             <size>
+              <width>24</width>
+              <height>24</height>
+             </size>
+            </property>
+            <property name="checkable">
+             <bool>false</bool>
+            </property>
+            <property name="checked">
+             <bool>false</bool>
+            </property>
+            <property name="autoExclusive">
+             <bool>false</bool>
+            </property>
+           </widget>
+          </item>
+          <item>
+           <spacer name="verticalSpacer_5">
+            <property name="orientation">
+             <enum>Qt::Orientation::Vertical</enum>
+            </property>
+            <property name="sizeHint" stdset="0">
+             <size>
+              <width>20</width>
+              <height>40</height>
+             </size>
+            </property>
+           </spacer>
+          </item>
+         </layout>
+        </widget>
+       </item>
+       <item row="0" column="0">
+        <widget class="QWidget" name="pb_contenedor_2" native="true">
+         <property name="minimumSize">
+          <size>
+           <width>0</width>
+           <height>0</height>
+          </size>
+         </property>
+         <property name="styleSheet">
+          <string notr="true">QWidget {
+	background-color: #1f1f1f;
+	border-radius: 15px;
+}
+
+QLabel {
+	margin: 5px;
+}
+
+QPushButton {
+	background-color: transparent;
+	border-radius: 5px;
+	font-size: 16px;
+	font-weight: bold;
+	margin: 0px 10px 0px 10px;
+	padding: 10px;
+}
+
+QPushButton::hover {
+	background-color: #2a2a2a;
+}
+
+QPushButton:checked {
+	background-color: #2a2a2a;
+}</string>
+         </property>
+         <layout class="QVBoxLayout" name="verticalLayout_10">
+          <property name="leftMargin">
+           <number>0</number>
+          </property>
+          <property name="topMargin">
+           <number>9</number>
+          </property>
+          <property name="rightMargin">
+           <number>0</number>
+          </property>
+          <property name="bottomMargin">
+           <number>0</number>
+          </property>
+          <item>
+           <widget class="QPushButton" name="pb_desplegable_2">
+            <property name="text">
+             <string/>
+            </property>
+            <property name="icon">
+             <iconset>
+              <normaloff>app/static/menu.png</normaloff>app/static/menu.png</iconset>
+            </property>
+            <property name="iconSize">
+             <size>
+              <width>24</width>
+              <height>24</height>
+             </size>
+            </property>
+            <property name="checkable">
+             <bool>true</bool>
+            </property>
+            <property name="checked">
+             <bool>false</bool>
+            </property>
+            <property name="autoExclusive">
+             <bool>false</bool>
+            </property>
+           </widget>
+          </item>
+          <item alignment="Qt::AlignmentFlag::AlignHCenter">
+           <widget class="QLabel" name="logo_2">
+            <property name="minimumSize">
+             <size>
+              <width>0</width>
+              <height>0</height>
+             </size>
+            </property>
+            <property name="maximumSize">
+             <size>
+              <width>81</width>
+              <height>110</height>
+             </size>
+            </property>
+            <property name="text">
+             <string/>
+            </property>
+            <property name="pixmap">
+             <pixmap>app/static/hotel-final-7.png</pixmap>
+            </property>
+            <property name="scaledContents">
+             <bool>true</bool>
+            </property>
+            <property name="alignment">
+             <set>Qt::AlignmentFlag::AlignCenter</set>
+            </property>
+           </widget>
+          </item>
+          <item>
+           <spacer name="verticalSpacer_25">
+            <property name="orientation">
+             <enum>Qt::Orientation::Vertical</enum>
+            </property>
+            <property name="sizeHint" stdset="0">
+             <size>
+              <width>20</width>
+              <height>40</height>
+             </size>
+            </property>
+           </spacer>
+          </item>
+          <item alignment="Qt::AlignmentFlag::AlignHCenter">
+           <widget class="QPushButton" name="pb_dashboard_2">
+            <property name="text">
+             <string/>
+            </property>
+            <property name="icon">
+             <iconset>
+              <normaloff>app/static/inicio.png</normaloff>app/static/inicio.png</iconset>
+            </property>
+            <property name="iconSize">
+             <size>
+              <width>24</width>
+              <height>24</height>
+             </size>
+            </property>
+            <property name="checkable">
+             <bool>true</bool>
+            </property>
+            <property name="checked">
+             <bool>true</bool>
+            </property>
+            <property name="autoExclusive">
+             <bool>true</bool>
+            </property>
+           </widget>
+          </item>
+          <item>
+           <spacer name="verticalSpacer_26">
+            <property name="orientation">
+             <enum>Qt::Orientation::Vertical</enum>
+            </property>
+            <property name="sizeHint" stdset="0">
+             <size>
+              <width>20</width>
+              <height>40</height>
+             </size>
+            </property>
+           </spacer>
+          </item>
+          <item>
+           <widget class="QPushButton" name="pb_check_in_2">
+            <property name="layoutDirection">
+             <enum>Qt::LayoutDirection::LeftToRight</enum>
+            </property>
+            <property name="text">
+             <string/>
+            </property>
+            <property name="icon">
+             <iconset resource="app/static/icons.qrc">
+              <normaloff>:/icons/llave-habitacion.png</normaloff>:/icons/llave-habitacion.png</iconset>
+            </property>
+            <property name="iconSize">
+             <size>
+              <width>24</width>
+              <height>24</height>
+             </size>
+            </property>
+            <property name="checkable">
+             <bool>true</bool>
+            </property>
+            <property name="checked">
+             <bool>false</bool>
+            </property>
+            <property name="autoExclusive">
+             <bool>true</bool>
+            </property>
+            <property name="autoDefault">
+             <bool>false</bool>
+            </property>
+            <property name="default">
+             <bool>false</bool>
+            </property>
+            <property name="flat">
+             <bool>false</bool>
+            </property>
+           </widget>
+          </item>
+          <item>
+           <spacer name="verticalSpacer">
+            <property name="orientation">
+             <enum>Qt::Orientation::Vertical</enum>
+            </property>
+            <property name="sizeHint" stdset="0">
+             <size>
+              <width>20</width>
+              <height>40</height>
+             </size>
+            </property>
+           </spacer>
+          </item>
+          <item>
+           <widget class="QPushButton" name="pb_check_out_2">
+            <property name="layoutDirection">
+             <enum>Qt::LayoutDirection::LeftToRight</enum>
+            </property>
+            <property name="text">
+             <string/>
+            </property>
+            <property name="icon">
+             <iconset>
+              <normaloff>app/static/reserva.png</normaloff>app/static/reserva.png</iconset>
+            </property>
+            <property name="iconSize">
+             <size>
+              <width>24</width>
+              <height>24</height>
+             </size>
+            </property>
+            <property name="checkable">
+             <bool>true</bool>
+            </property>
+            <property name="checked">
+             <bool>false</bool>
+            </property>
+            <property name="autoExclusive">
+             <bool>true</bool>
+            </property>
+            <property name="autoDefault">
+             <bool>false</bool>
+            </property>
+            <property name="default">
+             <bool>false</bool>
+            </property>
+            <property name="flat">
+             <bool>false</bool>
+            </property>
+           </widget>
+          </item>
+          <item>
+           <spacer name="verticalSpacer_27">
+            <property name="orientation">
+             <enum>Qt::Orientation::Vertical</enum>
+            </property>
+            <property name="sizeHint" stdset="0">
+             <size>
+              <width>20</width>
+              <height>40</height>
+             </size>
+            </property>
+           </spacer>
+          </item>
+          <item alignment="Qt::AlignmentFlag::AlignHCenter">
+           <widget class="QPushButton" name="btn_hospedar_2">
+            <property name="maximumSize">
+             <size>
+              <width>1</width>
+              <height>1</height>
+             </size>
+            </property>
+            <property name="text">
+             <string/>
+            </property>
+            <property name="icon">
+             <iconset>
+              <normaloff>app/static/hospedaje.png</normaloff>app/static/hospedaje.png</iconset>
+            </property>
+            <property name="iconSize">
+             <size>
+              <width>24</width>
+              <height>24</height>
+             </size>
+            </property>
+            <property name="checkable">
+             <bool>true</bool>
+            </property>
+            <property name="autoExclusive">
+             <bool>true</bool>
+            </property>
+           </widget>
+          </item>
+          <item alignment="Qt::AlignmentFlag::AlignHCenter">
+           <widget class="QPushButton" name="btn_habitaciones_2">
+            <property name="text">
+             <string/>
+            </property>
+            <property name="icon">
+             <iconset>
+              <normaloff>app/static/habitacion.png</normaloff>app/static/habitacion.png</iconset>
+            </property>
+            <property name="iconSize">
+             <size>
+              <width>24</width>
+              <height>24</height>
+             </size>
+            </property>
+            <property name="checkable">
+             <bool>true</bool>
+            </property>
+            <property name="autoExclusive">
+             <bool>true</bool>
+            </property>
+           </widget>
+          </item>
+          <item>
+           <spacer name="verticalSpacer_29">
+            <property name="orientation">
+             <enum>Qt::Orientation::Vertical</enum>
+            </property>
+            <property name="sizeHint" stdset="0">
+             <size>
+              <width>20</width>
+              <height>40</height>
+             </size>
+            </property>
+           </spacer>
+          </item>
+          <item alignment="Qt::AlignmentFlag::AlignHCenter">
+           <widget class="QPushButton" name="btn_huespedes_2">
+            <property name="text">
+             <string/>
+            </property>
+            <property name="icon">
+             <iconset>
+              <normaloff>app/static/huesped.png</normaloff>app/static/huesped.png</iconset>
+            </property>
+            <property name="iconSize">
+             <size>
+              <width>24</width>
+              <height>24</height>
+             </size>
+            </property>
+            <property name="checkable">
+             <bool>true</bool>
+            </property>
+            <property name="checked">
+             <bool>false</bool>
+            </property>
+            <property name="autoExclusive">
+             <bool>true</bool>
+            </property>
+           </widget>
+          </item>
+          <item>
+           <spacer name="verticalSpacer_30">
+            <property name="orientation">
+             <enum>Qt::Orientation::Vertical</enum>
+            </property>
+            <property name="sizeHint" stdset="0">
+             <size>
+              <width>20</width>
+              <height>40</height>
+             </size>
+            </property>
+           </spacer>
+          </item>
+          <item alignment="Qt::AlignmentFlag::AlignHCenter">
+           <widget class="QPushButton" name="btn_cerrarSesion_2">
+            <property name="text">
+             <string/>
+            </property>
+            <property name="icon">
+             <iconset>
+              <normaloff>app/static/sesion.png</normaloff>app/static/sesion.png</iconset>
+            </property>
+            <property name="iconSize">
+             <size>
+              <width>24</width>
+              <height>24</height>
+             </size>
+            </property>
+            <property name="checkable">
+             <bool>false</bool>
+            </property>
+            <property name="autoExclusive">
+             <bool>false</bool>
+            </property>
+           </widget>
+          </item>
+          <item>
+           <spacer name="verticalSpacer_31">
+            <property name="orientation">
+             <enum>Qt::Orientation::Vertical</enum>
+            </property>
+            <property name="sizeHint" stdset="0">
+             <size>
+              <width>20</width>
+              <height>40</height>
+             </size>
+            </property>
+           </spacer>
+          </item>
+         </layout>
+        </widget>
+       </item>
+       <item row="0" column="2">
+        <widget class="QStackedWidget" name="contenedor_paginas">
+         <property name="styleSheet">
+          <string notr="true">QLabel {
+	color: #1f1f1f;
+	font-size: 16px;
+	font-weight: bold;
+	/*margin: 10px;*/
+}
+
+QPushButton {
+	background-color: #298b51;
+	color: white;
+	border-radius: 5px;
+	font-size: 16px;
+	font-weight: bold;
+	margin: 10px;
+	padding: 10px;
+}
+
+QPushButton::hover {
+	background-color: #bbbbbb;
+}
+
+QLineEdit {
+	color: white;
+	background-color: #1f1f1f;
+	border-top: 0px solid #f9b749;
+    border-bottom: 2px solid #1f1f1f;
+	font-size: 16px;
+}
+
+QComboBox{
+	color: #1f1f1f;
+	background-color: #cccccc;
+	border-top: 0px solid #f9b749;
+    border-bottom: 2px solid #1f1f1f;
+	font-size: 16px;
+}
+
+QSpinBox {
+	color: #1f1f1f;
+	background-color: #cccccc;
+	border-top: 0px solid #f9b749;
+    border-bottom: 2px solid #1f1f1f;
+	font-size: 16px;
+}
+
+QSpinBox::up-button {
+	background-color:transparent
+}
+
+QSpinBox::down-button {
+	background-color:transparent
+}
+
+QDoubleSpinBox {
+	color: #1f1f1f;
+	background-color: #cccccc;
+	border-top: 0px solid #f9b749;
+    border-bottom: 2px solid #1f1f1f;
+	font-size: 16px;
+}
+
+QDoubleSpinBox::up-button {
+	background-color:transparent
+}
+
+QDoubleSpinBox::down-button {
+	background-color:transparent
+}
+
+QRadioButton {
+	color: white;
+	font-size: 16px;
+	font-weight: bold;
+	margin: 10px;
+}
+
+QRadioButton::indicator {
+	width: 16px;
+	height: 16px;
+	border-radius: 10px;
+	border: 2px solid gray;
+	background: #333333;
+}
+    
+QRadioButton::indicator:checked {
+	background: #1f1f1f;
+	border: 2px solid #1f1f1f;
+}
+
+QDateEdit {
+	color: #1f1f1f;
+	background-color: #cccccc;
+	border-top: 0px solid #f9b749;
+    border-bottom: 2px solid white;
+	font-size: 16px;
+}
+
+QDateEdit::up-button {
+	background-color:transparent
+}
+
+QDateEdit::down-button {
+	background-color:transparent
+}
+
+QTimeEdit {
+	color: white;
+	background-color: #1f1f1f;
+	border-top: 0px solid #f9b749;
+    border-bottom: 2px solid white;
+	font-size: 16px;
+}
+
+QTimeEdit::up-button {
+	background-color:transparent
+}
+
+QTimeEdit::down-button {
+	background-color:transparent
+}
+
+QDateTimeEdit {
+	color: #1f1f1f;
+	background-color: #cccccc;
+	border-top: 0px solid #f9b749;
+    border-bottom: 2px solid #1f1f1f;
+	font-size: 16px;
+}
+
+QDateTimeEdit::up-button {
+	background-color:transparent
+}
+
+QDateTimeEdit::down-button {
+	background-color:transparent
+}
+
+QTableWidget {
+	background-color: #dadada;
+	color: #1f1f1f;
+	gridline-color:  #121212;
+	alternate-background-color: #bbbbbb;
+}
+
+QHeaderView::section {
+	background-color: #f0eeee;
+	border: 1px solid #121212;
+	color:  #1f1f1f;
+	font-weight: bold;
+	padding-top: 5px;
+	padding-bottom: 5px;
+}
+
+QCalendarWidget QTableView {
+	background: #1f1f1f;
+	color: white;
+	font-size: 16px;
+	border: 2px solid #1f1f1f;;
+}
+
+QCalendarWidget QToolButton {
+	background: #1f1f1f;
+	margin: 2px;
+	padding: 2px;
+	color: white;
+	font-size: 16px;
+	border: 1px solid #121212;
+	border-radius: 3px;
+}
+
+QCalendarWidget QMenu {
+	background: #1f1f1f;
+	color: white;
+	font-size: 16px;
+	border: 1px solid #121212;
+}
+
+QCalendarWidget QWidget#qt_calendar_navigationbar {
+	background: transparent;
+	border-bottom: 0px solid #555;
+}
+
+QCalendarWidget QAbstractItemView {
+	selection-background-color: #f5f5f5;
+	selection-color: black;
+	alternate-background-color: #3a3a3a;
+}</string>
+         </property>
+         <property name="currentIndex">
+          <number>0</number>
+         </property>
+         <widget class="QWidget" name="pagina_inicio">
+          <property name="styleSheet">
+           <string notr="true">QLabel {
+	color: #f0eeee;
+	font-size: 48px;
+	font-weight: bold;
+	margin-top: 5px;
+}
+
+QPushButton {
+	background-color: #3f3f3f;
+	border-radius: 0px;
+	margin: 0px;
+	padding: 5px;
+}</string>
+          </property>
+          <layout class="QVBoxLayout" name="verticalLayout">
+           <item>
+            <widget class="QWidget" name="contenedor_dashboard" native="true">
+             <layout class="QGridLayout" name="gridLayout_8">
+              <property name="leftMargin">
+               <number>0</number>
+              </property>
+              <property name="topMargin">
+               <number>0</number>
+              </property>
+              <property name="rightMargin">
+               <number>0</number>
+              </property>
+              <property name="bottomMargin">
+               <number>0</number>
+              </property>
+              <property name="spacing">
+               <number>0</number>
+              </property>
+             </layout>
+            </widget>
+           </item>
+          </layout>
+         </widget>
+         <widget class="QWidget" name="pagina_check_in">
+          <property name="styleSheet">
+           <string notr="true"/>
+          </property>
+          <layout class="QVBoxLayout" name="verticalLayout_3">
+           <item>
+            <widget class="QWidget" name="contenedor_check_in" native="true">
+             <layout class="QGridLayout" name="gridLayout_4">
+              <property name="leftMargin">
+               <number>0</number>
+              </property>
+              <property name="topMargin">
+               <number>0</number>
+              </property>
+              <property name="rightMargin">
+               <number>0</number>
+              </property>
+              <property name="bottomMargin">
+               <number>0</number>
+              </property>
+              <property name="spacing">
+               <number>0</number>
+              </property>
+             </layout>
+            </widget>
+           </item>
+          </layout>
+         </widget>
+         <widget class="QWidget" name="pagina_check_out">
+          <property name="styleSheet">
+           <string notr="true"/>
+          </property>
+          <layout class="QVBoxLayout" name="verticalLayout_5">
+           <item>
+            <widget class="QWidget" name="contenedor_check_out" native="true">
+             <layout class="QGridLayout" name="gridLayout_5">
+              <property name="leftMargin">
+               <number>0</number>
+              </property>
+              <property name="topMargin">
+               <number>0</number>
+              </property>
+              <property name="rightMargin">
+               <number>0</number>
+              </property>
+              <property name="bottomMargin">
+               <number>0</number>
+              </property>
+              <property name="spacing">
+               <number>0</number>
+              </property>
+             </layout>
+            </widget>
+           </item>
+          </layout>
+         </widget>
+         <widget class="QWidget" name="pagina_habitaciones">
+          <layout class="QVBoxLayout" name="verticalLayout_9">
+           <item>
+            <widget class="QWidget" name="contenedor_habitacion" native="true">
+             <property name="styleSheet">
+              <string notr="true">/*QWidget {
+	background-color: transparent;
+	border-radius: 15px;
+}
+
+QPushButton {
+	background-color: transparent;
+	border-radius: 5px;
+	font-size: 16px;
+	font-weight: bold;
+	margin: 10px;
+	padding: 10px;
+}
+
+QPushButton::hover {
+	background-color: #2a2a2a;
+}
+
+*/</string>
+             </property>
+             <layout class="QGridLayout" name="gridLayout_6">
+              <property name="leftMargin">
+               <number>0</number>
+              </property>
+              <property name="topMargin">
+               <number>0</number>
+              </property>
+              <property name="rightMargin">
+               <number>0</number>
+              </property>
+              <property name="bottomMargin">
+               <number>0</number>
+              </property>
+              <property name="spacing">
+               <number>0</number>
+              </property>
+             </layout>
+            </widget>
+           </item>
+          </layout>
+         </widget>
+         <widget class="QWidget" name="pagina_huespedes">
+          <property name="styleSheet">
+           <string notr="true"/>
+          </property>
+          <layout class="QVBoxLayout" name="verticalLayout_4">
+           <item>
+            <widget class="QWidget" name="contenedor_huesped" native="true">
+             <layout class="QGridLayout" name="gridLayout_7">
+              <property name="leftMargin">
+               <number>0</number>
+              </property>
+              <property name="topMargin">
+               <number>0</number>
+              </property>
+              <property name="rightMargin">
+               <number>0</number>
+              </property>
+              <property name="bottomMargin">
+               <number>0</number>
+              </property>
+              <property name="spacing">
+               <number>0</number>
+              </property>
+             </layout>
+            </widget>
+           </item>
+          </layout>
+         </widget>
+        </widget>
+       </item>
+      </layout>
+     </widget>
+    </item>
+   </layout>
+  </widget>
+ </widget>
+ <resources>
+  <include location="app/static/icons.qrc"/>
+ </resources>
+ <connections>
+  <connection>
+   <sender>pb_desplegable</sender>
+   <signal>toggled(bool)</signal>
+   <receiver>pb_contenedor_2</receiver>
+   <slot>setHidden(bool)</slot>
+   <hints>
+    <hint type="sourcelabel">
+     <x>265</x>
+     <y>39</y>
+    </hint>
+    <hint type="destinationlabel">
+     <x>86</x>
+     <y>135</y>
+    </hint>
+   </hints>
+  </connection>
+  <connection>
+   <sender>pb_desplegable</sender>
+   <signal>toggled(bool)</signal>
+   <receiver>pb_contenedor</receiver>
+   <slot>setVisible(bool)</slot>
+   <hints>
+    <hint type="sourcelabel">
+     <x>265</x>
+     <y>42</y>
+    </hint>
+    <hint type="destinationlabel">
+     <x>264</x>
+     <y>128</y>
+    </hint>
+   </hints>
+  </connection>
+  <connection>
+   <sender>pb_dashboard_2</sender>
+   <signal>toggled(bool)</signal>
+   <receiver>pb_dashboard</receiver>
+   <slot>setChecked(bool)</slot>
+   <hints>
+    <hint type="sourcelabel">
+     <x>82</x>
+     <y>242</y>
+    </hint>
+    <hint type="destinationlabel">
+     <x>248</x>
+     <y>242</y>
+    </hint>
+   </hints>
+  </connection>
+  <connection>
+   <sender>btn_hospedar_2</sender>
+   <signal>toggled(bool)</signal>
+   <receiver>btn_hospedar</receiver>
+   <slot>setChecked(bool)</slot>
+   <hints>
+    <hint type="sourcelabel">
+     <x>49</x>
+     <y>395</y>
+    </hint>
+    <hint type="destinationlabel">
+     <x>96</x>
+     <y>395</y>
+    </hint>
+   </hints>
+  </connection>
+  <connection>
+   <sender>btn_habitaciones_2</sender>
+   <signal>toggled(bool)</signal>
+   <receiver>btn_habitaciones</receiver>
+   <slot>setChecked(bool)</slot>
+   <hints>
+    <hint type="sourcelabel">
+     <x>82</x>
+     <y>412</y>
+    </hint>
+    <hint type="destinationlabel">
+     <x>265</x>
+     <y>412</y>
+    </hint>
+   </hints>
+  </connection>
+  <connection>
+   <sender>btn_huespedes_2</sender>
+   <signal>toggled(bool)</signal>
+   <receiver>btn_huespedes</receiver>
+   <slot>setChecked(bool)</slot>
+   <hints>
+    <hint type="sourcelabel">
+     <x>77</x>
+     <y>488</y>
+    </hint>
+    <hint type="destinationlabel">
+     <x>250</x>
+     <y>488</y>
+    </hint>
+   </hints>
+  </connection>
+  <connection>
+   <sender>pb_dashboard</sender>
+   <signal>toggled(bool)</signal>
+   <receiver>pb_dashboard_2</receiver>
+   <slot>setChecked(bool)</slot>
+   <hints>
+    <hint type="sourcelabel">
+     <x>248</x>
+     <y>242</y>
+    </hint>
+    <hint type="destinationlabel">
+     <x>82</x>
+     <y>242</y>
+    </hint>
+   </hints>
+  </connection>
+  <connection>
+   <sender>btn_hospedar</sender>
+   <signal>toggled(bool)</signal>
+   <receiver>btn_hospedar_2</receiver>
+   <slot>setChecked(bool)</slot>
+   <hints>
+    <hint type="sourcelabel">
+     <x>96</x>
+     <y>395</y>
+    </hint>
+    <hint type="destinationlabel">
+     <x>49</x>
+     <y>395</y>
+    </hint>
+   </hints>
+  </connection>
+  <connection>
+   <sender>btn_habitaciones</sender>
+   <signal>toggled(bool)</signal>
+   <receiver>btn_habitaciones_2</receiver>
+   <slot>setChecked(bool)</slot>
+   <hints>
+    <hint type="sourcelabel">
+     <x>265</x>
+     <y>412</y>
+    </hint>
+    <hint type="destinationlabel">
+     <x>74</x>
+     <y>412</y>
+    </hint>
+   </hints>
+  </connection>
+  <connection>
+   <sender>btn_huespedes</sender>
+   <signal>toggled(bool)</signal>
+   <receiver>btn_huespedes_2</receiver>
+   <slot>setChecked(bool)</slot>
+   <hints>
+    <hint type="sourcelabel">
+     <x>250</x>
+     <y>488</y>
+    </hint>
+    <hint type="destinationlabel">
+     <x>82</x>
+     <y>488</y>
+    </hint>
+   </hints>
+  </connection>
+  <connection>
+   <sender>pb_desplegable_2</sender>
+   <signal>toggled(bool)</signal>
+   <receiver>pb_contenedor_2</receiver>
+   <slot>setHidden(bool)</slot>
+   <hints>
+    <hint type="sourcelabel">
+     <x>53</x>
+     <y>44</y>
+    </hint>
+    <hint type="destinationlabel">
+     <x>82</x>
+     <y>85</y>
+    </hint>
+   </hints>
+  </connection>
+  <connection>
+   <sender>pb_desplegable_2</sender>
+   <signal>toggled(bool)</signal>
+   <receiver>pb_contenedor</receiver>
+   <slot>setVisible(bool)</slot>
+   <hints>
+    <hint type="sourcelabel">
+     <x>89</x>
+     <y>61</y>
+    </hint>
+    <hint type="destinationlabel">
+     <x>257</x>
+     <y>220</y>
+    </hint>
+   </hints>
+  </connection>
+  <connection>
+   <sender>pb_desplegable_2</sender>
+   <signal>toggled(bool)</signal>
+   <receiver>pb_desplegable</receiver>
+   <slot>setChecked(bool)</slot>
+   <hints>
+    <hint type="sourcelabel">
+     <x>57</x>
+     <y>55</y>
+    </hint>
+    <hint type="destinationlabel">
+     <x>151</x>
+     <y>58</y>
+    </hint>
+   </hints>
+  </connection>
+  <connection>
+   <sender>pb_desplegable</sender>
+   <signal>toggled(bool)</signal>
+   <receiver>pb_desplegable_2</receiver>
+   <slot>setChecked(bool)</slot>
+   <hints>
+    <hint type="sourcelabel">
+     <x>216</x>
+     <y>59</y>
+    </hint>
+    <hint type="destinationlabel">
+     <x>60</x>
+     <y>61</y>
+    </hint>
+   </hints>
+  </connection>
+  <connection>
+   <sender>pb_check_in_2</sender>
+   <signal>toggled(bool)</signal>
+   <receiver>pb_check_in</receiver>
+   <slot>setChecked(bool)</slot>
+   <hints>
+    <hint type="sourcelabel">
+     <x>62</x>
+     <y>275</y>
+    </hint>
+    <hint type="destinationlabel">
+     <x>138</x>
+     <y>291</y>
+    </hint>
+   </hints>
+  </connection>
+  <connection>
+   <sender>pb_check_in</sender>
+   <signal>toggled(bool)</signal>
+   <receiver>pb_check_in_2</receiver>
+   <slot>setChecked(bool)</slot>
+   <hints>
+    <hint type="sourcelabel">
+     <x>165</x>
+     <y>277</y>
+    </hint>
+    <hint type="destinationlabel">
+     <x>71</x>
+     <y>284</y>
+    </hint>
+   </hints>
+  </connection>
+  <connection>
+   <sender>pb_check_out_2</sender>
+   <signal>toggled(bool)</signal>
+   <receiver>pb_check_out</receiver>
+   <slot>setChecked(bool)</slot>
+   <hints>
+    <hint type="sourcelabel">
+     <x>40</x>
+     <y>346</y>
+    </hint>
+    <hint type="destinationlabel">
+     <x>160</x>
+     <y>354</y>
+    </hint>
+   </hints>
+  </connection>
+  <connection>
+   <sender>pb_check_out</sender>
+   <signal>toggled(bool)</signal>
+   <receiver>pb_check_out_2</receiver>
+   <slot>setChecked(bool)</slot>
+   <hints>
+    <hint type="sourcelabel">
+     <x>171</x>
+     <y>342</y>
+    </hint>
+    <hint type="destinationlabel">
+     <x>79</x>
+     <y>351</y>
+    </hint>
+   </hints>
+  </connection>
+ </connections>
+</ui>

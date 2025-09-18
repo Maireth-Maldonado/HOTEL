@@ -1,0 +1,393 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<ui version="4.0">
+ <class>MainWindowLogin</class>
+ <widget class="QMainWindow" name="MainWindowLogin">
+  <property name="geometry">
+   <rect>
+    <x>0</x>
+    <y>0</y>
+    <width>300</width>
+    <height>500</height>
+   </rect>
+  </property>
+  <property name="minimumSize">
+   <size>
+    <width>300</width>
+    <height>500</height>
+   </size>
+  </property>
+  <property name="windowTitle">
+   <string>Hotel Cariongo - Login</string>
+  </property>
+  <property name="styleSheet">
+   <string notr="true">QWidget {
+	background-color: #dadada;
+	color: white;
+}
+
+QLabel {
+	color: #1f1f1f;
+	font-size: 16px;
+	font-weight: bold;
+}
+
+QPushButton {
+	background-color: #298b51;
+	color: white;
+	border-radius: 5px;
+	font-size: 16px;
+	font-weight: bold;
+	margin: 10px;
+	padding: 10px;
+}
+
+QPushButton::hover {
+	background-color: rgb(53, 110, 74);
+}
+
+QLineEdit {
+	color: #1f1f1f;
+	background-color: #cccccc;
+	border-top: 0px solid #f9b749;
+	font-size: 16px;
+	border-radius: 5px;
+}
+
+QComboBox{
+	color: #1f1f1f;
+	background-color: #cccccc;
+	border-top: 0px solid #f9b749;
+    border-bottom: 2px solid #1f1f1f;
+	font-size: 16px;
+}
+
+QSpinBox {
+	color: #1f1f1f;
+	background-color: #cccccc;
+	border-top: 0px solid #f9b749;
+    border-bottom: 2px solid #1f1f1f;
+	font-size: 16px;
+}
+
+QSpinBox::up-button {
+	background-color:transparent
+}
+
+QSpinBox::down-button {
+	background-color:transparent
+}
+
+QDoubleSpinBox {
+	color: #1f1f1f;
+	background-color: #cccccc;
+	border-top: 0px solid #f9b749;
+    border-bottom: 2px solid #1f1f1f;
+	font-size: 16px;
+}
+
+QDoubleSpinBox::up-button {
+	background-color:transparent
+}
+
+QDoubleSpinBox::down-button {
+	background-color:transparent
+}
+
+QRadioButton {
+	color: white;
+	font-size: 16px;
+	font-weight: bold;
+	margin: 10px;
+}
+
+QRadioButton::indicator {
+	width: 16px;
+	height: 16px;
+	border-radius: 10px;
+	border: 2px solid gray;
+	background: #333333;
+}
+    
+QRadioButton::indicator:checked {
+	background: #1f1f1f;
+	border: 2px solid #1f1f1f;
+}
+
+QTableWidget {
+	background-color: #dadada;
+	color: #1f1f1f;
+	gridline-color:  #121212;
+	alternate-background-color: #bbbbbb;
+}
+
+QHeaderView::section {
+	background-color: #f0eeee;
+	border: 1px solid #121212;
+	color:  #1f1f1f;
+	font-weight: bold;
+	padding-top: 5px;
+	padding-bottom: 5px;
+}</string>
+  </property>
+  <widget class="QWidget" name="centralwidget">
+   <layout class="QHBoxLayout" name="horizontalLayout">
+    <item alignment="Qt::AlignmentFlag::AlignVCenter">
+     <widget class="QWidget" name="container" native="true">
+      <property name="styleSheet">
+       <string notr="true"/>
+      </property>
+      <layout class="QGridLayout" name="gridLayout">
+       <property name="leftMargin">
+        <number>0</number>
+       </property>
+       <property name="topMargin">
+        <number>0</number>
+       </property>
+       <property name="rightMargin">
+        <number>0</number>
+       </property>
+       <property name="bottomMargin">
+        <number>0</number>
+       </property>
+       <property name="horizontalSpacing">
+        <number>6</number>
+       </property>
+       <property name="verticalSpacing">
+        <number>30</number>
+       </property>
+       <item row="7" column="0" alignment="Qt::AlignmentFlag::AlignHCenter">
+        <widget class="QWidget" name="container_bar" native="true">
+         <property name="minimumSize">
+          <size>
+           <width>250</width>
+           <height>0</height>
+          </size>
+         </property>
+         <layout class="QVBoxLayout" name="verticalLayout_3">
+          <item>
+           <widget class="QLabel" name="datos_incorrectos">
+            <property name="styleSheet">
+             <string notr="true">color: red;</string>
+            </property>
+            <property name="text">
+             <string/>
+            </property>
+            <property name="alignment">
+             <set>Qt::AlignmentFlag::AlignCenter</set>
+            </property>
+           </widget>
+          </item>
+         </layout>
+        </widget>
+       </item>
+       <item row="1" column="0" alignment="Qt::AlignmentFlag::AlignHCenter">
+        <widget class="QWidget" name="container_inputs" native="true">
+         <property name="styleSheet">
+          <string notr="true"/>
+         </property>
+         <layout class="QGridLayout" name="gridLayout_2">
+          <property name="leftMargin">
+           <number>0</number>
+          </property>
+          <property name="topMargin">
+           <number>0</number>
+          </property>
+          <property name="rightMargin">
+           <number>0</number>
+          </property>
+          <property name="bottomMargin">
+           <number>0</number>
+          </property>
+          <property name="horizontalSpacing">
+           <number>2</number>
+          </property>
+          <property name="verticalSpacing">
+           <number>20</number>
+          </property>
+          <item row="3" column="1">
+           <widget class="QLineEdit" name="enter_password_data">
+            <property name="minimumSize">
+             <size>
+              <width>175</width>
+              <height>50</height>
+             </size>
+            </property>
+            <property name="toolTip">
+             <string/>
+            </property>
+            <property name="echoMode">
+             <enum>QLineEdit::EchoMode::Password</enum>
+            </property>
+            <property name="placeholderText">
+             <string> Ingresar Contraseña</string>
+            </property>
+           </widget>
+          </item>
+          <item row="1" column="0">
+           <widget class="QLabel" name="lbl_username">
+            <property name="minimumSize">
+             <size>
+              <width>45</width>
+              <height>45</height>
+             </size>
+            </property>
+            <property name="text">
+             <string/>
+            </property>
+            <property name="pixmap">
+             <pixmap resource="app/static/icons.qrc">:/icons/usuario_logo.png</pixmap>
+            </property>
+           </widget>
+          </item>
+          <item row="3" column="0">
+           <widget class="QLabel" name="lbl_password">
+            <property name="minimumSize">
+             <size>
+              <width>45</width>
+              <height>45</height>
+             </size>
+            </property>
+            <property name="text">
+             <string/>
+            </property>
+            <property name="pixmap">
+             <pixmap resource="app/static/icons.qrc">:/icons/candado.png</pixmap>
+            </property>
+           </widget>
+          </item>
+          <item row="1" column="1">
+           <widget class="QLineEdit" name="enter_username_data">
+            <property name="minimumSize">
+             <size>
+              <width>175</width>
+              <height>50</height>
+             </size>
+            </property>
+            <property name="maximumSize">
+             <size>
+              <width>300</width>
+              <height>16777215</height>
+             </size>
+            </property>
+            <property name="styleSheet">
+             <string notr="true"/>
+            </property>
+            <property name="placeholderText">
+             <string> Ingresar Usuario</string>
+            </property>
+           </widget>
+          </item>
+         </layout>
+        </widget>
+       </item>
+       <item row="0" column="0" alignment="Qt::AlignmentFlag::AlignHCenter">
+        <widget class="QWidget" name="container_logo" native="true">
+         <property name="maximumSize">
+          <size>
+           <width>200</width>
+           <height>135</height>
+          </size>
+         </property>
+         <layout class="QVBoxLayout" name="verticalLayout">
+          <property name="leftMargin">
+           <number>0</number>
+          </property>
+          <property name="topMargin">
+           <number>0</number>
+          </property>
+          <property name="rightMargin">
+           <number>0</number>
+          </property>
+          <property name="bottomMargin">
+           <number>0</number>
+          </property>
+          <item alignment="Qt::AlignmentFlag::AlignHCenter">
+           <widget class="QLabel" name="lbl_session">
+            <property name="maximumSize">
+             <size>
+              <width>200</width>
+              <height>135</height>
+             </size>
+            </property>
+            <property name="layoutDirection">
+             <enum>Qt::LayoutDirection::LeftToRight</enum>
+            </property>
+            <property name="text">
+             <string/>
+            </property>
+            <property name="pixmap">
+             <pixmap resource="app/static/icons.qrc">:/icons/hotel-final-2.png</pixmap>
+            </property>
+            <property name="scaledContents">
+             <bool>false</bool>
+            </property>
+            <property name="alignment">
+             <set>Qt::AlignmentFlag::AlignCenter</set>
+            </property>
+           </widget>
+          </item>
+         </layout>
+        </widget>
+       </item>
+       <item row="3" column="0" alignment="Qt::AlignmentFlag::AlignHCenter">
+        <widget class="QWidget" name="container_button" native="true">
+         <property name="minimumSize">
+          <size>
+           <width>0</width>
+           <height>50</height>
+          </size>
+         </property>
+         <property name="layoutDirection">
+          <enum>Qt::LayoutDirection::LeftToRight</enum>
+         </property>
+         <layout class="QVBoxLayout" name="verticalLayout_2">
+          <property name="spacing">
+           <number>0</number>
+          </property>
+          <property name="topMargin">
+           <number>0</number>
+          </property>
+          <property name="rightMargin">
+           <number>0</number>
+          </property>
+          <property name="bottomMargin">
+           <number>0</number>
+          </property>
+          <item>
+           <widget class="QPushButton" name="btn_enter">
+            <property name="minimumSize">
+             <size>
+              <width>100</width>
+              <height>60</height>
+             </size>
+            </property>
+            <property name="maximumSize">
+             <size>
+              <width>150</width>
+              <height>50</height>
+             </size>
+            </property>
+            <property name="text">
+             <string>Ingresar</string>
+            </property>
+           </widget>
+          </item>
+         </layout>
+        </widget>
+       </item>
+      </layout>
+     </widget>
+    </item>
+   </layout>
+  </widget>
+ </widget>
+ <tabstops>
+  <tabstop>enter_username_data</tabstop>
+  <tabstop>enter_password_data</tabstop>
+  <tabstop>btn_enter</tabstop>
+ </tabstops>
+ <resources>
+  <include location="app/static/icons.qrc"/>
+ </resources>
+ <connections/>
+</ui>
